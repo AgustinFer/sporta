@@ -1,7 +1,5 @@
 <?php
 
-require_once __DIR__ . '/conexion.php';
-
 class Usuario{
     
     private $id, $usuario, $rol, $direccion, $localidad, $fecha_alta;
