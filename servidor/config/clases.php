@@ -2,61 +2,7 @@
 
 require_once __DIR__ . '/conexion.php';
 
-abstract class Persona{
-    
-    protected $nombre,$apellido,$email,$celular,$dni;
-
-    #region Getters
-    public function getNombre(){
-        return $this->nombre;
-    }
-    public function getApellido(){
-        return $this->apellido;
-    }
-    public function getEmail(){
-        return $this->email;
-    }
-    public function getCelular(){
-        return $this->celular;
-    }
-    public function getDni(){
-        return $this->dni;
-    }
-    #endregion
-    #region Setters
-    public function setNombre($nombre){
-        $this->nombre = $nombre;
-    }
-    public function setApellido($apellido){
-        $this->apellido = $apellido;
-    }
-    public function setCelular($celular){
-        $this->celular = $celular;
-    }
-    public function setEmail($email){
-        $this->email = $email;
-    }
-    public function setDni($dni){
-        $this->dni = $dni;
-    }
-    #endregion
-
-    }
-class Cliente extends Persona{
-    private $id;
-
-    public function __construct($id,$nombre,$apellido,$email,$celular,$dni){
-        $this->id=$id;
-        $this->nombre=$nombre;
-        $this->apellido=$apellido;
-        $this->email=$email;
-        $this->celular=$celular;
-        $this->dni=$dni;
-    }
-
-}
-
-class Usuario extends Persona{
+class Usuario{
     
     private $id, $usuario, $rol, $direccion, $localidad, $fecha_alta;
 
