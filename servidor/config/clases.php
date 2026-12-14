@@ -3,6 +3,7 @@
 class Usuario{
     
     private $id, $usuario, $rol, $direccion, $localidad, $fecha_alta;
+    public $nombre, $apellido, $email, $celular, $dni;
 
     public function __construct($id,$nombre,$apellido,$email,$celular,$dni,$usuario,$rol,$direccion,$localidad,$fecha_alta=null){
         $this->id = $id;
@@ -22,6 +23,26 @@ class Usuario{
 
     public function getId(){
         return $this->id;
+    }
+
+    public function getNombre(){
+        return $this->nombre;
+    }
+
+    public function getApellido(){
+        return $this->apellido;
+    }
+
+    public function getEmail(){
+        return $this->email;
+    }
+
+    public function getCelular(){
+        return $this->celular;
+    }
+
+    public function getDni(){
+        return $this->dni;
     }
 
     public function getRol(){
