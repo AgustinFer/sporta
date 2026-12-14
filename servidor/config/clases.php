@@ -57,6 +57,26 @@ class Usuario{
         $this->usuario = $usuario;
     }
 
+    public function setNombre($nombre){
+        $this->nombre = $nombre;
+    }
+
+    public function setApellido($apellido){
+        $this->apellido = $apellido;
+    }
+
+    public function setEmail($email){
+        $this->email = $email;
+    }
+
+    public function setCelular($celular){
+        $this->celular = $celular;
+    }
+
+    public function setDni($dni){
+        $this->dni = $dni;
+    }
+
     public function getDireccion(){
         return $this->direccion;
     }
